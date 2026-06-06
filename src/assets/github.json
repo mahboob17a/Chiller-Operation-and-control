@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "image": "https://picsum.photos/600/400?random=1",
+    "title": "E-Commerce Store",
+    "description": "A full-stack e-commerce application with user authentication, product management, cart functionality, and payment integration.",
+    "tags": ["React", "Node.js", "MongoDB", "Express"],
+    "repoLink": "https://github.com/username/ecommerce-store",
+    "demoLink": "https://ecommerce-demo.vercel.app"
+  },
+  {
+    "id": 2,
+    "image": "https://picsum.photos/600/400?random=2",
+    "title": "Task Manager",
+    "description": "A productivity app that allows users to create, update, organize, and track tasks efficiently.",
+    "tags": ["React", "Firebase", "Tailwind CSS"],
+    "repoLink": "https://github.com/username/task-manager",
+    "demoLink": "https://taskmanager-demo.vercel.app"
+  },
+  {
+    "id": 3,
+    "image": "https://picsum.photos/600/400?random=3",
+    "title": "Weather Dashboard",
+    "description": "A responsive weather application that displays current weather and forecasts using a public API.",
+    "tags": ["JavaScript", "API", "CSS"],
+    "repoLink": "https://github.com/username/weather-dashboard",
+    "demoLink": "https://weather-demo.netlify.app"
+  },
+  {
+    "id": 4,
+    "image": "https://picsum.photos/600/400?random=4",
+    "title": "Portfolio Website",
+    "description": "A personal portfolio website showcasing projects, skills, and contact information.",
+    "tags": ["React", "SCSS", "Framer Motion"],
+    "repoLink": "https://github.com/username/portfolio",
+    "demoLink": "https://portfolio-demo.vercel.app"
+  },
+  {
+    "id": 5,
+    "image": "https://picsum.photos/600/400?random=5",
+    "title": "Chat Application",
+    "description": "A real-time messaging application with authentication and live communication features.",
+    "tags": ["Socket.io", "Node.js", "React"],
+    "repoLink": "https://github.com/username/chat-app",
+    "demoLink": "https://chat-demo.vercel.app"
+  },
+  {
+    "id": 6,
+    "image": "https://picsum.photos/600/400?random=6",
+    "title": "Movie Explorer",
+    "description": "An application for browsing and searching movies with detailed information and ratings.",
+    "tags": ["React", "TMDB API", "CSS"],
+    "repoLink": "https://github.com/username/movie-explorer",
+    "demoLink": "https://movie-demo.netlify.app"
+  },
+   {
+    "id": 7,
+    "image": "https://picsum.photos/600/400?random=7",
+    "title": "Food Delivery App",
+    "description": "A modern food ordering platform with restaurant listings, cart management, and order tracking.",
+    "tags": ["React", "Redux", "Node.js"],
+    "repoLink": "https://github.com/username/food-delivery-app",
+    "demoLink": "https://food-delivery-demo.vercel.app"
+  },
+  {
+    "id": 8,
+    "image": "https://picsum.photos/600/400?random=8",
+    "title": "Expense Tracker",
+    "description": "Track income, expenses, and savings with interactive charts and monthly reports.",
+    "tags": ["React", "Chart.js", "Firebase"],
+    "repoLink": "https://github.com/username/expense-tracker",
+    "demoLink": "https://expense-tracker-demo.netlify.app"
+  },
+  {
+    "id": 9,
+    "image": "https://picsum.photos/600/400?random=9",
+    "title": "Recipe Finder",
+    "description": "Search thousands of recipes, save favorites, and create personalized meal plans.",
+    "tags": ["React", "API", "Tailwind CSS"],
+    "repoLink": "https://github.com/username/recipe-finder",
+    "demoLink": "https://recipe-finder-demo.vercel.app"
+  },
+  {
+    "id": 10,
+    "image": "https://picsum.photos/600/400?random=10",
+    "title": "Fitness Tracker",
+    "description": "Monitor workouts, calories burned, and fitness goals with detailed analytics.",
+    "tags": ["React Native", "Firebase", "Charts"],
+    "repoLink": "https://github.com/username/fitness-tracker",
+    "demoLink": "https://fitness-demo.vercel.app"
+  },
+  {
+    "id": 11,
+    "image": "https://picsum.photos/600/400?random=11",
+    "title": "Online Learning Platform",
+    "description": "An LMS platform featuring courses, quizzes, progress tracking, and certifications.",
+    "tags": ["Next.js", "MongoDB", "Express"],
+    "repoLink": "https://github.com/username/learning-platform",
+    "demoLink": "https://learning-platform-demo.vercel.app"
+  },
+  {
+    "id": 12,
+    "image": "https://picsum.photos/600/400?random=12",
+    "title": "Travel Booking Portal",
+    "description": "Book hotels, flights, and travel packages through a clean and responsive interface.",
+    "tags": ["React", "Node.js", "Stripe"],
+    "repoLink": "https://github.com/username/travel-booking",
+    "demoLink": "https://travel-booking-demo.netlify.app"
+  },
+  {
+    "id": 13,
+    "image": "https://picsum.photos/600/400?random=13",
+    "title": "Music Streaming App",
+    "description": "A Spotify-inspired music streaming platform with playlists and recommendations.",
+    "tags": ["React", "Node.js", "MongoDB"],
+    "repoLink": "https://github.com/username/music-streaming-app",
+    "demoLink": "https://music-stream-demo.vercel.app"
+  },
+  {
+    "id": 14,
+    "image": "https://picsum.photos/600/400?random=14",
+    "title": "Real Estate Marketplace",
+    "description": "Browse, search, and list properties with map integration and advanced filters.",
+    "tags": ["Next.js", "PostgreSQL", "Tailwind CSS"],
+    "repoLink": "https://github.com/username/real-estate-marketplace",
+    "demoLink": "https://real-estate-demo.vercel.app"
+  },
+  {
+    "id": 15,
+    "image": "https://picsum.photos/600/400?random=15",
+    "title": "Job Portal",
+    "description": "A recruitment platform connecting employers and job seekers with smart filtering.",
+    "tags": ["React", "Node.js", "MongoDB"],
+    "repoLink": "https://github.com/username/job-portal",
+    "demoLink": "https://job-portal-demo.netlify.app"
+  },
+  {
+    "id": 16,
+    "image": "https://picsum.photos/600/400?random=16",
+    "title": "AI Image Generator",
+    "description": "Generate AI-powered images from text prompts with user galleries and downloads.",
+    "tags": ["React", "OpenAI API", "Express"],
+    "repoLink": "https://github.com/username/ai-image-generator",
+    "demoLink": "https://ai-image-demo.vercel.app"
+  }
+]
